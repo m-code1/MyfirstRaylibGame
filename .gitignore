@@ -1,0 +1,10 @@
+# Compiled game files
+game.exe
+*.o
+*.obj
+
+# Temporary files
+*.log
+
+# VS Code temporary data
+.vscode/ipch/
