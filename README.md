@@ -56,8 +56,8 @@ MyfirstRaylibGame/
 ### 3. Game Window
 ![Game Window](screenshots/game-window.png)
 
-### 4. Additional Screenshot
-![Additional Screenshot](screenshots/image.png)
+### 4. VR Cube Close-up
+![VR Cube Close-up](screenshots/simulator.png)
 
 ---
 
