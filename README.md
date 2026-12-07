@@ -18,7 +18,6 @@ I'm learning how to develop games from scratch no game engines.
 MyfirstRaylibGame/
 ├── .vscode/
 ├── resources/
-│   ├── scarfy.png
 │   └── shaders/
 │       └── glsl330/
 │           └── distortion.fs
@@ -32,17 +31,7 @@ MyfirstRaylibGame/
 - Raylib window initialization
 - 2D graphics rendering
 - Texture loading
-- Scarfy sprite asset
 - GLSL shader effects
-
-## 🎯 Learning Goals
-
-- Master C programming.
-- Understand game loops and rendering.
-- Learn sprite animation.
-- Implement collision detection.
-- Develop complete 2D games.
-- Build reusable game systems.
 
 
 ## 📸 Screenshots
