@@ -2,7 +2,7 @@
 
 My first 2D game development project using **C programming and Raylib**.
 
-I'm learning how to develop games from scratch no game engines.
+I'm learning how to use raylib and develop games from scratch no game engines use.
 
 ## 🛠️ Technologies Used
 
